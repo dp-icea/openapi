@@ -4,6 +4,14 @@ Todas as mudanças relevantes nas especificações são registradas aqui. O form
 
 ## [Não publicado]
 
+## [1.0.3] - 2026-11-22
+
+### Corrigido
+
+- `dss.yaml`, `sw-uss.yaml`, `sw-uss-homologacao.yaml`, `gerenciador-constraints.yaml`, `provedor-zona-utm.yaml`:
+  as altitudes `W84` dos exemplos ficam acima do terreno de São Paulo (cerca de 760 m `W84`); antes começavam em 0 m,
+  abaixo do solo.
+
 ## [1.0.0] - 2026-11-04
 
 ### Adicionado
@@ -16,5 +24,6 @@ Todas as mudanças relevantes nas especificações são registradas aqui. O form
 - `provedor-zona-utm.yaml`: Provedor de Zona UTM.
 - `provedor-altitude-terreno.yaml`: Provedor de Altitude de Terreno.
 
-[Não publicado]: https://github.com/dp-icea/openapi/compare/v1.0.0...HEAD
+[Não publicado]: https://github.com/dp-icea/openapi/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/dp-icea/openapi/releases/tag/v1.0.3
 [1.0.0]: https://github.com/dp-icea/openapi/releases/tag/v1.0.0

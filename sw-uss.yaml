@@ -1,7 +1,7 @@
 openapi: 3.0.2
 info:
   title: SW-USS
-  version: 1.0.2
+  version: 1.0.3
   description: |
     Endpoints que todo SW-USS (Gerenciador de Operações) expõe aos demais participantes do BR-UTM. O seu SW-USS também chama estes mesmos endpoints nos outros SW-USS: o contrato é o mesmo nos dois sentidos.
 
@@ -207,11 +207,11 @@ paths:
                               - lat: -23.54
                                 lng: -46.64
                             altitude_lower:
-                              value: 0
+                              value: 760
                               reference: W84
                               units: M
                             altitude_upper:
-                              value: 120
+                              value: 880
                               reference: W84
                               units: M
                           time_start:
@@ -429,11 +429,11 @@ paths:
                               value: 1500
                               units: M
                           altitude_lower:
-                            value: 0
+                            value: 760
                             reference: W84
                             units: M
                           altitude_upper:
-                            value: 200
+                            value: 960
                             reference: W84
                             units: M
                         time_start:
@@ -1171,11 +1171,11 @@ paths:
                           - lat: -23.53
                             lng: -46.65
                         altitude_lower:
-                          value: 0
+                          value: 760
                           reference: W84
                           units: M
                         altitude_upper:
-                          value: 150
+                          value: 910
                           reference: W84
                           units: M
                       time_start:

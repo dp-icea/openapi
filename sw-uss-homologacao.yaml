@@ -1,7 +1,7 @@
 openapi: 3.0.2
 info:
   title: 'SW-USS: homologação'
-  version: 1.0.2
+  version: 1.0.3
   description: |
     Interfaces de teste que o SW-USS expõe para a homologação. Quem chama é o BR-UTM Lab (DECEA), não os outros SW-USS; a interface de Versioning também é consultada em produção por um serviço do DECEA.
 
@@ -174,11 +174,11 @@ paths:
                           value: 2000
                           units: M
                       altitude_lower:
-                        value: 0
+                        value: 760
                         reference: W84
                         units: M
                       altitude_upper:
-                        value: 3000
+                        value: 3760
                         reference: W84
                         units: M
                     time_start:

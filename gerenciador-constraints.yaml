@@ -1,7 +1,7 @@
 openapi: 3.0.2
 info:
   title: SW-USS Gerenciador de Constraints
-  version: 1.0.0
+  version: 1.0.3
   description: |
     Como obter os detalhes de uma constraint encontrada no DSS. Toda constraint reference do DSS aponta, em `uss_base_url`, para o SW-USS Gerenciador de Constraints que a gerencia, e é nele que o seu SW-USS busca os detalhes, sempre do mesmo jeito. O seu SW-USS **chama** este endpoint; não o implementa.
 
@@ -126,11 +126,11 @@ paths:
                               - lat: -23.54
                                 lng: -46.64
                             altitude_lower:
-                              value: 0
+                              value: 760
                               reference: W84
                               units: M
                             altitude_upper:
-                              value: 120
+                              value: 880
                               reference: W84
                               units: M
                           time_start:

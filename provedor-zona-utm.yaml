@@ -1,7 +1,7 @@
 openapi: 3.0.2
 info:
   title: Provedor de Zona UTM
-  version: 1.0.0
+  version: 1.0.3
   description: |
     Informa as Zonas UTM em que cada empresa pode operar. O seu SW-USS **chama** este serviço; não o implementa. O Provedor de Zona UTM faz parte do ECO-UTM e é mantido pelo DECEA.
 
@@ -93,11 +93,11 @@ paths:
                                 value: 5000.0
                                 units: M
                             altitude_lower:
-                              value: 0.0
+                              value: 760.0
                               reference: W84
                               units: M
                             altitude_upper:
-                              value: 150.0
+                              value: 910.0
                               reference: W84
                               units: M
                           time_start:
@@ -123,11 +123,11 @@ paths:
                               - lat: -23.57
                                 lng: -46.60
                             altitude_lower:
-                              value: 0.0
+                              value: 760.0
                               reference: W84
                               units: M
                             altitude_upper:
-                              value: 120.0
+                              value: 880.0
                               reference: W84
                               units: M
                           time_start:
@@ -222,11 +222,11 @@ paths:
                               value: 5000.0
                               units: M
                           altitude_lower:
-                            value: 0.0
+                            value: 760.0
                             reference: W84
                             units: M
                           altitude_upper:
-                            value: 150.0
+                            value: 910.0
                             reference: W84
                             units: M
                         time_start:
