@@ -4,6 +4,13 @@ Todas as mudanças relevantes nas especificações são registradas aqui. O form
 
 ## [Não publicado]
 
+## [1.0.4] - 2026-11-22
+
+### Corrigido
+
+- `dss.yaml`: a resposta `403` de `updateOperationalIntentReference` e `deleteOperationalIntentReference` inclui o
+  caso em que o `sub` do token não é o `manager` da referência (regra já descrita em "Autenticação").
+
 ## [1.0.3] - 2026-11-22
 
 ### Corrigido
@@ -24,6 +31,7 @@ Todas as mudanças relevantes nas especificações são registradas aqui. O form
 - `provedor-zona-utm.yaml`: Provedor de Zona UTM.
 - `provedor-altitude-terreno.yaml`: Provedor de Altitude de Terreno.
 
-[Não publicado]: https://github.com/dp-icea/openapi/compare/v1.0.3...HEAD
+[Não publicado]: https://github.com/dp-icea/openapi/compare/v1.0.4...HEAD
+[1.0.4]: https://github.com/dp-icea/openapi/releases/tag/v1.0.4
 [1.0.3]: https://github.com/dp-icea/openapi/releases/tag/v1.0.3
 [1.0.0]: https://github.com/dp-icea/openapi/releases/tag/v1.0.0

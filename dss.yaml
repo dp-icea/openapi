@@ -1,7 +1,7 @@
 openapi: 3.0.2
 info:
   title: DSS
-  version: 1.0.3
+  version: 1.0.4
   description: |
     O DSS (Discovery and Synchronization Service) é o serviço do BR-UTM em que os SW-USS descobrem uns aos outros. Ele não guarda os detalhes das operações, só **referências**: onde e quando existe uma entidade, qual SW-USS a gerencia e a URL (`uss_base_url`) em que os detalhes podem ser obtidos diretamente com esse SW-USS.
 
@@ -522,7 +522,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/ErrorResponse'
           description: >-
-            O token de acesso foi decodificado, mas não contém um escopo adequado a este endpoint.
+            O token de acesso foi decodificado, mas não contém um escopo adequado a este endpoint, ou o `sub` do token não é o `manager` da referência.
         '409':
           content:
             application/json:
@@ -594,7 +594,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/ErrorResponse'
           description: >-
-            O token de acesso foi decodificado, mas não contém um escopo adequado a este endpoint.
+            O token de acesso foi decodificado, mas não contém um escopo adequado a este endpoint, ou o `sub` do token não é o `manager` da referência.
         '404':
           content:
             application/json:
